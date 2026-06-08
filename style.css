@@ -1,0 +1,13 @@
+body{
+    background:#f4f7fc;
+}
+
+.card{
+    border:none;
+    border-radius:15px;
+}
+
+table{
+    border-radius:10px;
+    overflow:hidden;
+}
